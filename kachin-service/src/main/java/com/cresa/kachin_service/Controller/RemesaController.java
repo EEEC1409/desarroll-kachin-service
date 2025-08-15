@@ -23,6 +23,5 @@ public class RemesaController {
         if(resultQuery.isEmpty())
             return ResponseEntity.noContent().build();
         return ResponseEntity.ok(resultQuery);
-
     }
 }
