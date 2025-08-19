@@ -1,4 +1,4 @@
-package com.cresa.kachin_service.Repository;
+package com.cresa.kachin_service.CRepository;
 
 import com.cresa.kachin_service.Domain.Entity.TransaccionRemesa;
 import org.springframework.data.jpa.repository.JpaRepository;
